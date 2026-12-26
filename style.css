@@ -1,0 +1,144 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #eee9ff, #d9d1f5);
+    min-height: 100vh;
+    color: #30264b;
+}
+
+header {
+    text-align: center;
+    padding: 45px 15px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #71658f;
+}
+
+.container {
+    background: white;
+    width: 90%;
+    max-width: 600px;
+    margin: 0 auto 40px;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.container h2 {
+    margin-bottom: 22px;
+}
+
+#task-form {
+    display: flex;
+    gap: 10px;
+}
+
+#task-input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-weight: bold;
+}
+
+#task-form button {
+    background: #7254c7;
+    color: white;
+}
+
+#remaining {
+    margin: 20px 0;
+    color: #7254c7;
+    font-weight: bold;
+}
+
+.filters {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.filter {
+    background: #eeeaf8;
+    color: #51446f;
+}
+
+.filter.active {
+    background: #7254c7;
+    color: white;
+}
+
+#task-list {
+    list-style: none;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 5px;
+    border-bottom: 1px solid #eee;
+}
+
+.task span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+.task.completed span {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.delete-btn {
+    background: #ffe7e7;
+    color: #c33;
+}
+
+#clear-completed {
+    background: #30264b;
+    color: white;
+    margin-top: 22px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #71658f;
+}
+
+@media (max-width: 450px) {
+    .container {
+        padding: 20px;
+    }
+
+    #task-form {
+        flex-direction: column;
+    }
+
+    #task-form button {
+        width: 100%;
+    }
+}

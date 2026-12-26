@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>My To-Do List</h1>
+        <p>Organisez votre journée simplement.</p>
+    </header>
+
+    <main class="container">
+
+        <h2>Mes tâches</h2>
+
+        <form id="task-form">
+            <input
+                type="text"
+                id="task-input"
+                placeholder="Ajouter une nouvelle tâche..."
+                aria-label="Nouvelle tâche"
+            >
+            <button type="submit">Ajouter +</button>
+        </form>
+
+        <p id="remaining">0 tâche restante</p>
+
+        <nav class="filters">
+            <button class="filter active" data-filter="all">Toutes</button>
+            <button class="filter" data-filter="active">Actives</button>
+            <button class="filter" data-filter="completed">Terminées</button>
+        </nav>
+
+        <ul id="task-list"></ul>
+
+        <button id="clear-completed">
+            Supprimer les tâches terminées
+        </button>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - My To-Do List</p>
+    </footer>
+
+</body>
+</html>
